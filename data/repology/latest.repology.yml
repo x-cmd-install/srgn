@@ -1,3 +1,10 @@
+- repo: homebrew
+  srcname: srgn
+  visiblename: srgn
+  version: 0.14.4
+  origversion: null
+  status: newest
+  summary: Code surgeon for precise text and code transplantation
 - repo: arch
   subrepo: extra
   srcname: srgn
@@ -9,13 +16,6 @@
   summary: A code surgeon for precise text and code transplantation
   licenses:
     - MIT
-- repo: homebrew
-  srcname: srgn
-  visiblename: srgn
-  version: 0.14.4
-  origversion: null
-  status: newest
-  summary: Code surgeon for precise text and code transplantation
 - repo: homebrew
   srcname: srgn
   visiblename: srgn
@@ -114,7 +114,7 @@
     - nix@alice-carroll.pet
   licenses:
     - MIT
-- repo: nix_unstable
+- repo: nix_stable_26_11
   srcname: srgn
   visiblename: srgn
   version: 0.14.4
@@ -126,14 +126,15 @@
     - nix@alice-carroll.pet
   licenses:
     - MIT
-- repo: parabola
-  subrepo: extra
+- repo: nix_unstable
   srcname: srgn
-  binname: srgn
   visiblename: srgn
-  version: 0.14.2
-  origversion: 0.14.2-1
-  status: outdated
-  summary: A code surgeon for precise text and code transplantation
+  version: 0.14.4
+  origversion: null
+  status: newest
+  summary: Code surgeon for precise text and code transplantation
+  maintainers:
+    - chocholaty.david@protonmail.com
+    - nix@alice-carroll.pet
   licenses:
     - MIT
