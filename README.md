@@ -48,12 +48,12 @@ Total: **11,216** lines of code across **94** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-07 | 2 | 1 | 4 | 0 | 0 | 5 |
-| last60d | 2026-10-08 | 2 | 3 | 4 | 0 | 0 | 11 |
-| 90d | 2026-09-08 | 2 | 5 | 4 | 0 | 0 | 13 |
-| last180d | 2026-06-10 | 2 | 13 | 4 | 1 | 0 | 22 |
-| 360d | 2025-12-12 | 3 | 25 | 4 | 2 | 0 | 39 |
-| last720d | 2024-12-17 | 8 | 113 | 4 | 4 | 1 | 152 |
+| 30d | 2026-11-08 | 2 | 0 | 4 | 0 | 0 | 5 |
+| last60d | 2026-10-09 | 2 | 3 | 4 | 0 | 0 | 11 |
+| 90d | 2026-09-09 | 2 | 5 | 4 | 0 | 0 | 13 |
+| last180d | 2026-06-11 | 2 | 13 | 4 | 1 | 0 | 22 |
+| 360d | 2025-12-13 | 3 | 25 | 4 | 2 | 0 | 39 |
+| last720d | 2024-12-18 | 8 | 113 | 4 | 4 | 1 | 152 |
 
 ## Release assets
 
@@ -64,16 +64,6 @@ Total: **11,216** lines of code across **94** files in the top 5 languages.
 | [srgn-x86_64-pc-windows-msvc.tgz](https://github.com/alexpovel/srgn/releases/download/srgn-v0.14.4/srgn-x86_64-pc-windows-msvc.tgz) | 4.2 MiB | `native/win/x64` |
 | [srgn-x86_64-unknown-linux-gnu.tgz](https://github.com/alexpovel/srgn/releases/download/srgn-v0.14.4/srgn-x86_64-unknown-linux-gnu.tgz) | 4.6 MiB | `native/linux/x64/glibc` |
 
-## Distribution status
-
-Reported by **13** distros on [repology.org](https://repology.org/project/srgn). **4** are ✅ on the latest upstream release, **8** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Arch | `0.14.2` | ⚠️ outdated |
-| Homebrew | `0.14.4` | ✅ latest |
-| Nix unstable | `0.14.4` | ✅ latest |
-
 ## Improve this data
 
 Install metadata for srgn lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `srgn` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -83,4 +73,4 @@ Install metadata for srgn lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261207.yml` · 2026-12-07T09:19:36Z._
+_Snapshot: `data/card/261208.yml` · 2026-12-08T11:32:32Z._
