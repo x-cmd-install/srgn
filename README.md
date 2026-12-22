@@ -48,12 +48,12 @@ Total: **11,216** lines of code across **94** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-21 | 0 | 0 | 3 | 0 | 0 | 0 |
-| last60d | 2026-10-22 | 2 | 3 | 4 | 0 | 0 | 8 |
-| 90d | 2026-09-22 | 2 | 5 | 4 | 0 | 0 | 13 |
-| last180d | 2026-06-24 | 2 | 13 | 4 | 0 | 0 | 22 |
-| 360d | 2025-12-26 | 3 | 25 | 4 | 2 | 0 | 39 |
-| last720d | 2024-12-31 | 8 | 113 | 4 | 4 | 0 | 152 |
+| 30d | 2026-11-22 | 0 | 0 | 3 | 0 | 0 | 0 |
+| last60d | 2026-10-23 | 2 | 3 | 4 | 0 | 0 | 8 |
+| 90d | 2026-09-23 | 2 | 5 | 4 | 0 | 0 | 13 |
+| last180d | 2026-06-25 | 2 | 13 | 4 | 0 | 0 | 22 |
+| 360d | 2025-12-27 | 3 | 25 | 4 | 2 | 0 | 39 |
+| last720d | 2025-01-01 | 8 | 108 | 4 | 4 | 0 | 152 |
 
 ## Release assets
 
@@ -73,4 +73,4 @@ Install metadata for srgn lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261221.yml` · 2026-12-21T06:36:56Z._
+_Snapshot: `data/card/261222.yml` · 2026-12-22T07:36:59Z._
